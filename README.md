@@ -1,14 +1,11 @@
 # cisco-cp-8831-dcu-controller
-Using a Cisco conference phone interface as a keypad and lcd screen over usb
-
-## Overview
-Using the DCU as a cheap display for your project (with optional key input):
+Using the Cisco 8831-dcu as a cheap display and keypad for your project:
 ![example screen](./pictures/unit02_dot_graphics_thumb.jpg)
 
 ## Hardware Revisions
 Currently this applies to the V01 model (`CP-8831-DCU-S-V01`). It contains a Texas Instruments `LM3S5R31 ARM Cortex-M3` microcontroller.
 
-There is a second version which I belive switches to a ST (STMicroelectronics) microcontroller, but without having a V02 I am only guessing.
+There is a second version which I believe switches to a ST (STMicroelectronics) microcontroller, but without having a V02 I am only guessing.
 
 As far as I can tell the communication protocol is identical. The USB device/vendor ID may be different.
 
