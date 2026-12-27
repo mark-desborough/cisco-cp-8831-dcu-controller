@@ -5,7 +5,7 @@ Using the Cisco 8831-dcu as a cheap display and keypad for your project:
 ## Hardware Revisions
 Currently this applies to the V01 model (`CP-8831-DCU-S-V01`). It contains a Texas Instruments `LM3S5R31 ARM Cortex-M3` microcontroller.
 
-There is a second version which I believe switches to a ST (STMicroelectronics) microcontroller, but without having a V02 I am only guessing.
+The V02 and V03 model switches a ST (STMicroelectronics) microcontroller. A `STM32F401` in both versions I have observed.
 
 As far as I can tell the communication protocol is identical. The USB device/vendor ID may be different.
 
